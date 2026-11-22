@@ -25,4 +25,10 @@ htmlcov/
 outputs/
 data/.resolved/
 data/**/labels.cache
-runs/            # training outputs (previously committed runs stay tracked)
+# Training outputs (previously committed runs stay tracked)
+runs/
+
+# Pretrained checkpoint is downloaded on demand
+models/yolov10n.pt
+*.pt
+!models/helmet_yolov10n_best.pt

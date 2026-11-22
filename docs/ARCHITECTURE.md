@@ -110,9 +110,9 @@ Helmet-Safety-Detection-/
 ├── .github/workflows/ci.yml  # lint + mypy + test (3.12, 3.13) + docker smoke test
 ├── data/                     # dataset YOLO (Roboflow, CC BY 4.0): train/valid/test + data.yaml
 ├── models/
-│   ├── yolov10n.pt           # pretrained COCO (dùng để fine-tune)
+│   ├── yolov10n.pt           # pretrained COCO, tự tải khi train (không commit)
 │   └── helmet_yolov10n_best.pt  # model đã train (50 epoch) dùng cho inference
-├── runs/                     # lịch sử train cũ (giữ lại để tham khảo)
+├── runs/                     # lịch sử train cũ: chỉ giữ biểu đồ/metrics, đã bỏ weights
 ├── docs/ARCHITECTURE.md
 ├── train.py / val.py / inference.py   # shim tương thích ngược → CLI mới
 ├── src/helmet_safety/
